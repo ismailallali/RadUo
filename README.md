@@ -94,7 +94,6 @@ a download. You can turn online cover lookups off in **Settings > Music**.
 RadUo has no account and no analytics. It contacts these services only when the
 matching feature is used:
 
-<img width="1090" height="816" alt="Screenshot From 2026-12-03 18-02-38" src="https://github.com/user-attachments/assets/f7bf4ebd-fc9f-43f4-a278-f63bb2eae0c3" />
 
 
 - **Radio Browser** for station lists and search.
