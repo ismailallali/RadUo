@@ -13,12 +13,17 @@
   saved-song playlist. Browse thousands of stations, find out what song is
   playing, save it, and play or download it later.</b>
 </p>
-
 <p align="center">
-  <a href="https://github.com/ismailallali/RadUo/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ismailallali/RadUo?style=for-the-badge&label=Download&color=2ea44f&logo=github&include_prereleases" alt="Download the latest release">
+  <a href="https://github.com/ismailallali/RadUo-releases/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ismailallali/RadUo-releases?style=for-the-badge&label=DOWNLOAD&logo=github&color=2ea44f" alt="Download">
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-20bbe4?style=for-the-badge" alt="Platform">
+  <a href="https://github.com/ismailallali/RadUo-releases/releases/latest">
+    <img src="https://img.shields.io/github/downloads/ismailallali/RadUo-releases/total?style=for-the-badge&color=bf0fff" alt="Downloads">
   </a>
 </p>
+
+
 
 <img width="1086" height="811" alt="Screenshot From 2026-12-03 17-54-42" src="https://github.com/user-attachments/assets/3b86931b-ae45-48d5-9ecb-1f1be996f570" />
 
