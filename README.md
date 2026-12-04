@@ -65,6 +65,7 @@ Get the latest version from the
 
 | System | File | How to install |
 | --- | --- | --- |
+| Windows 10+ (x64) | `RadUo-Setup-<version>-x64.exe` | Double-click the installer and follow the prompts |
 | Ubuntu 22.04+ (x86_64) | `raduo_<version>_amd64.deb` | `sudo apt install ./raduo_<version>_amd64.deb` |
 | Other Linux (x86_64) | `RadUo-<version>-x86_64.AppImage` | `chmod +x` the file, then run it |
 
