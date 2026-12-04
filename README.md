@@ -30,9 +30,6 @@
 
 <img width="1086" height="811" alt="Screenshot From 2026-12-03 17-54-42" src="https://github.com/user-attachments/assets/3b86931b-ae45-48d5-9ecb-1f1be996f570" />
 
-<img width="1089" height="813" alt="Screenshot From 2026-12-03 18-14-11" src="https://github.com/user-attachments/assets/1f5c6ce0-bf5c-48a2-8c0a-064534aee5ed" />
-
-
 <img width="1085" height="713" alt="Screenshot From 2026-12-03 17-59-40" src="https://github.com/user-attachments/assets/3b0da7ae-c771-406c-a2ad-fd798fe75fab" />
 
 
