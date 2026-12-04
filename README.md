@@ -1,11 +1,14 @@
 # RadUo
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/66c45bff-a39b-4052-8557-a0c00effcf13">
-    <img width="420" alt="RadUo" src="PASTE-DARK-LOGO-URL-HERE">
-  </picture>
+<img width="128" height="128" alt="raduo-256" src="https://github.com/user-attachments/assets/e3a3e1e7-a28a-4664-968e-f2eb12ebd155" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/66c45bff-a39b-4052-8557-a0c00effcf13">
+    <img width="420" alt="RadUo" src="https://github.com/user-attachments/assets/66c45bff-a39b-4052-8557-a0c00effcf13">
+  </picture>
+</p>
 
 
 <p align="center">
